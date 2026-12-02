@@ -102,12 +102,14 @@
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg" height="40" alt="Jupyter Notebook"/>&nbsp;
 </td>
 </tr>
+<tr>
 <td><b>Concepts</b></td>
 <td>
 <img src="https://img.shields.io/badge/Object--Oriented%20Programming-grey?style=flat" />&nbsp;
 <img src="https://img.shields.io/badge/Data%20Structures-grey?style=flat" />&nbsp;
 <img src="https://img.shields.io/badge/Algorithms-grey?style=flat" />
 </td>
+</tr>
 <tr>
 <td><b>Tools</b></td>
 <td>
@@ -130,8 +132,8 @@
 ## 📊 My GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jleongdev&show_icons=true&theme=dracula&hide_border=false" height="150" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jleongdev&layout=compact&theme=dracula&hide_border=false" height="150" alt="Top languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=jleongdev&show_icons=true&theme=dracula&hide_border=false" height="150" alt="GitHub stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=jleongdev&layout=compact&theme=dracula&hide_border=false" height="150" alt="Top languages" />
 </div>
 
 ###
