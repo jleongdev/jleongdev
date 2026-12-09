@@ -68,6 +68,16 @@
 </td>
 </tr>
 <tr>
+<td><b>Cloud & Services</b></td>
+<td>
+<img src="https://cdn.simpleicons.org/vercel/000000/ffffff" height="40" alt="Vercel"/>&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" height="40" alt="Supabase"/>&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cloudflare/cloudflare-original.svg" height="40" alt="Cloudflare"/>&nbsp;
+<img src="https://cdn.simpleicons.org/resend/000000/ffffff" height="40" alt="Resend"/>&nbsp;
+<img src="https://raw.githubusercontent.com/Infisical/infisical/main/img/logotransparent.png" height="40" alt="Infisical"/>
+</td>
+</tr>
+<tr>
 <td><b>Web Development</b></td>
 <td>
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" height="40" alt="React"/>&nbsp;
